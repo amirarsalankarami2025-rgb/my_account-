@@ -1,4 +1,4 @@
-import ava.util.Scan
+import ava.util.Scane
 
 public class SimpleCulalcaf
     public static void main(String[] args) {
