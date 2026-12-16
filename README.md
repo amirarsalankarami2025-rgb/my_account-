@@ -1,4 +1,4 @@
-import ava.util.Scand
+import ava.util.Scaner
 
 public class SimpleCulalcat
     public static void main(String[] args) {
